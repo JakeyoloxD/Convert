@@ -1,0 +1,207 @@
+﻿Report,Description,Object,Folders,Applications,Default Picker Report,Default Display Report
+Access Rules (Admin),,Access Rule,,ReadiNow Core Data,No,No
+Active Vehicles,,Vehicle,,ReadiNow Console,No,No
+Agents TEMP,,AI Agent,,ReadiNow Core Data,No,No
+AI Agents,,AI Agent,,ReadiNow Console,No,No
+Alerts,All system alerts,Alert Log Entry,Metrics,ReadiNow Core Data,Yes,Yes
+All Type Picker Report,,Type,,ReadiNow Core Data,Yes,No
+All Types,List of resource types.,Type,,ReadiNow Core Data,No,No
+API Callouts,"Libraries of external/third-party APIs that may be called from Workflows.",API Callout Library,Integration,ReadiNow Core Data,Yes,Yes
+API Callouts,,API Callout,,ReadiNow Core Data,Yes,Yes
+API Endpoints,,API Endpoint,,ReadiNow Core Data,Yes,Yes
+API Keys,Security access to APIs,API Key,Integration,ReadiNow Core Data,No,No
+API Members,,API Member Mapping,,ReadiNow Core Data,No,Yes
+APIs,Web APIs,API,Integration,ReadiNow Core Data,No,No
+Application Management,,Application,,ReadiNow Console,No,No
+Applications,"A report of all non-System Applications installed and available for selection.",Application,,ReadiNow Core Data,Yes,No
+Audit Log,Report showing audit log entries.,Managed Object Log Entry,Audit,ReadiNow Core Data,Yes,Yes
+Audit Policies (Admin),,Record Change Audit Policy,,ReadiNow Core Data,No,No
+Basic Role User Accounts,,User Account,,ReadiNow Core Data,No,No
+Basic Roles,,Basic Role,,ReadiNow Console,Yes,Yes
+Boards,,Board,,ReadiNow Core Data,No,No
+Boards,,Board,Resources,ReadiNow Core Data,No,No
+Boards (Admin),,Board,,ReadiNow Core Data,No,No
+Business Unit Report,,Business Unit,,Fleet Me Adv Baseline (Nova),Yes,Yes
+Calculated Results,A list of all calculated results reports in the system.,Calculated Result,,ReadiNow Console,Yes,Yes
+Campaign Results,The results from a survey campaign. Used in the campaign form.,Survey Result,,ReadiNow Core Data,No,No
+Campaigns,,Survey Campaign,,ReadiNow Core Data,Yes,Yes
+Chart Picker Report,,Chart,,ReadiNow Core Data,No,No
+Charts,,Chart,Resources,ReadiNow Core Data,No,No
+Charts (Admin),,Chart,,ReadiNow Core Data,No,No
+Choice Field Details,A list of all choice fields types in the system.,Choice Field,,ReadiNow Console,No,No
+Choice Fields,A list of all choice fields types in the system.,Choice Field,Resources,ReadiNow Console,Yes,Yes
+Choice Options,,Choice Option,,ReadiNow Core Data,No,Yes
+Choice Options,,Choice Option Set,Surveys,ReadiNow Core Data,Yes,Yes
+Choice Options Picker,,Choice Option,,ReadiNow Core Data,Yes,No
+Choice Values,Displays all of the options available for a given choice field type.,Choice Field Value,,ReadiNow Console,Yes,Yes
+Choice Values (Active),Displays the active options for a given choice field type.,Choice Field Value,,ReadiNow Console,No,No
+Concurrent Users (Detailed),,Concurrent User Metric Data,,ReadiNow Core Data,No,No
+Concurrent Users (Max. Daily),,Maximum Concurrent Users Metric Data,,ReadiNow Core Data,No,No
+Conditional Format Icons,List of icons that can be used for conditional formatting.,Conditional Format Icon,Settings,ReadiNow Core Data,No,No
+Configuration Changes,Configuration changes that have occurred.,Configuration Change Log Entry,Audit,ReadiNow Core Data,Yes,Yes
+Credential Configuration,Credentials that have been configured,Credential Configuration,,ReadiNow Core Data,Yes,Yes
+Derived Types Report,,Type,,ReadiNow Core Data,No,No
+Document Default Display Report,,Document,,ReadiNow Core Data,No,Yes
+Document Default Picker Report,,Document,,ReadiNow Core Data,Yes,No
+Document Downloads,,File Data Log Entry,,ReadiNow Core Data,Yes,Yes
+Document Library View,A report used to populate the contents of the Document Library view.,Document,,ReadiNow Console,No,No
+Document Picker Report,,Document,,ReadiNow Core Data,No,No
+Document Templates (Admin),,Report Template,,ReadiNow Core Data,No,No
+Document Types,,Document Type,Settings,ReadiNow Console,No,No
+Document Version,,Document Revision,,ReadiNow Console,Yes,Yes
+Email Attachments,,File,,ReadiNow Core Data,No,No
+Email Footers,,Email Template Footer,Notifications,ReadiNow Console,No,No
+Email Headers,,Email Template Header,Notifications,ReadiNow Console,No,No
+Email Templates,,Email Template,Notifications,ReadiNow Console,No,No
+Email Templates,,Email Template,,ReadiNow Core Data,Yes,Yes
+Event,,Event,,ReadiNow Core Data,Yes,Yes
+Event Log,,Log Entry,Audit,ReadiNow Core Data,No,No
+Existing Questions,,Survey Question,,ReadiNow Core Data,No,No
+Export Runs,Historical export runs,Export Run,Integration,ReadiNow Core Data,Yes,Yes
+Field Report,,Field,,ReadiNow Core Data,Yes,Yes
+File Report,,File,,ReadiNow Core Data,Yes,Yes
+File Storage,,File Size Metric Data,,ReadiNow Core Data,No,No
+Form Pages,,Page,,ReadiNow Core Data,No,No
+Forms,Customisable edit forms,Custom Edit Form,Resources,ReadiNow Core Data,Yes,Yes
+Forms (Admin),,Custom Edit Form,,ReadiNow Core Data,No,No
+Fuel Entry Report,,Fuel Entry,,Fleet Me Adv Baseline (Nova),Yes,Yes
+Full Role User Accounts,,User Account,,ReadiNow Core Data,No,No
+Full Roles,,User Role,,ReadiNow Core Data,No,No
+Gift Register,,Gift Register,Gift Register,Gift Registry,Yes,Yes
+Gifts Waiting Approval,,Gift Register,,Gift Registry,No,No
+Health Check Item Chart Report,,Health Check Item,,ReadiNow Core Data,No,No
+Health Check Messages,,Health Check Message,,ReadiNow Core Data,Yes,Yes
+Health Check Results,,Health Check Item,,ReadiNow Core Data,Yes,Yes
+Health Check Types,,Health Check Type,,ReadiNow Core Data,Yes,Yes
+Hierarchies,,Hierarchy,Resources,ReadiNow Core Data,Yes,Yes
+Hierarchies (Admin),,Hierarchy,,ReadiNow Core Data,No,No
+Icons,Icons Report,Icon,Document Library,ReadiNow Core Data,No,No
+Identity Provider Claim Report,,Identity Provider Claim,,ReadiNow Core Data,Yes,Yes
+Identity Providers,,Identity Provider,Security,ReadiNow Core Data,Yes,Yes
+Import Runs,Historical import runs,Import Run,Integration,ReadiNow Core Data,Yes,Yes
+Import Spreadsheet,Configurations for importing spreadsheets and other data files.,Import Configuration,Integration,ReadiNow Core Data,Yes,Yes
+Importable Types,,Importable Type,,ReadiNow Core Data,No,No
+Inboxes,Mail boxes for sending and receiving emails,Inbox,Settings,ReadiNow Core Data,Yes,Yes
+Individual Results,,Survey Result,,ReadiNow Core Data,No,No
+IP Ranges,,IP Address Range,Security,ReadiNow Core Data,Yes,Yes
+Issues Report,,Issues,,Fleet Me Adv Baseline (Nova),Yes,Yes
+Last Health Check Run,,Health Check Run,,ReadiNow Core Data,No,No
+Lite Role User Accounts,,User Account,,ReadiNow Core Data,No,No
+Lite Roles,,Lite Role,,ReadiNow Console,Yes,Yes
+Maintenance Item Report,,Maintenance Item,,,Yes,Yes
+Maintenance Periods,,Scheduled Maintenance Period,Settings,ReadiNow Core Data,Yes,Yes
+Maintenance Report,,Maintenance Item,,ReadiNow Console,No,No
+Managed Types,,Managed Type,,ReadiNow Core Data,No,No
+Multistep Form Pages,,Page,,ReadiNow Core Data,No,No
+My Tasks,Tasks that are waiting for me to complete.,Task,Tasks,ReadiNow Core Data,No,No
+Navigation App Pages,Report to be used as picker report for nova page field in user accounts form. App pages without an input object or a defined context entity type are excluded from the results.,Page,,ReadiNow Core Data,No,No
+Navigation Apps,Report to be used as picker report for nova app field in user accounts form. This report displays a list of all enabled apps.,UI App,,ReadiNow Core Data,No,No
+Navigation Element Report,Report to be used as picker report for page field in user accounts form.,Navigation Element,,ReadiNow Core Data,No,No
+Non Abstract Objects,,Type,,ReadiNow Core Data,No,No
+Notification Targets,,Notification Target,,ReadiNow Core Data,No,No
+Notifications,,Notification Source,,ReadiNow Core Data,Yes,Yes
+Notifications,,Notification,,ReadiNow Core Data,Yes,Yes
+OAuth Client Secrets,,OAuth Client Secret,,ReadiNow Core Data,Yes,Yes
+OAuth Client Secrets (Related),,OAuth Client Secret,,ReadiNow Core Data,No,No
+OAuth Clients,,OAuth Client,Integration,ReadiNow Core Data,Yes,Yes
+Object Counts,,Object Count Metric Data,,ReadiNow Core Data,No,No
+Object Search,,Managed Type,,ReadiNow Core Data,No,No
+Objects,List of resource types.,Type,Resources,ReadiNow Console,Yes,Yes
+Offline Profiles,The profiles available to users of the Offline application.,Offline Profile,,ReadiNow Core Data,Yes,Yes
+OpenID Connect Identity Provider Users,,Identity Provider User,,ReadiNow Core Data,Yes,Yes
+OpenID Connect Identity Providers,OpenID Connect Identity Provider Picker Report,Identity Provider,,ReadiNow Core Data,No,No
+Organisation Assets,,Organisation Assets,,ReadiNow Core Data,Yes,Yes
+Organisation Structure,,Organisation Structure,,ReadiNow Core Data,No,Yes
+Outcomes,,Survey Outcome,,ReadiNow Core Data,Yes,Yes
+People Display Report,People report.,Person,People and Tasks,ReadiNow Core Data,No,Yes
+People Picker Report,People report.,Person,,ReadiNow Core Data,Yes,No
+Person Email Fields,,String Field,,ReadiNow Core Data,No,No
+Person Phone Fields,,String Field,,ReadiNow Core Data,No,No
+Photos,Photos Report,Photo,Document Library,ReadiNow Core Data,No,No
+Process Picker Report,,UI Process,,ReadiNow Core Data,Yes,No
+Process Runs,,Process Run,,ReadiNow Core Data,No,No
+Process Step Tasks,,Process Step Task,,ReadiNow Core Data,Yes,Yes
+Processes,,UI Process,,ReadiNow Core Data,No,No
+Published Page Versions,,Page Version,,ReadiNow Core Data,Yes,Yes
+Purge Backups,,Purge Backup,Document Library,ReadiNow Core Data,Yes,Yes
+Purgeable Type,,Purgeable Type,,ReadiNow Core Data,Yes,No
+Question Categories,,Question Category,Surveys,ReadiNow Core Data,Yes,Yes
+Question Libraries,,Question Library,Surveys,ReadiNow Core Data,Yes,Yes
+Questions for Question Library Form,,Survey Question,,ReadiNow Core Data,No,No
+Received Email,,Received Email,,ReadiNow Core Data,Yes,Yes
+Recipients,,Person,,ReadiNow Core Data,No,No
+Record Change Policies,The record change audit policies,Record Change Audit Policy,Audit,ReadiNow Core Data,No,No
+Record Counts,,Record Count Metric Data,,ReadiNow Core Data,No,No
+Record Name and Type,,Resource,,ReadiNow Core Data,No,No
+Relationship Choice Field Object Report,,Relationship,,ReadiNow Core Data,No,No
+Relationship Picker Report,,Relationship,,ReadiNow Core Data,No,No
+Relationship Picker Report (Forward),,Relationship,,ReadiNow Core Data,No,No
+Relationship Picker Report (Reverse),,Relationship,,ReadiNow Core Data,No,No
+Relationships,,Relationship,Resources,ReadiNow Console,No,No
+Remote Credential Picker,,Remote Credential,,ReadiNow Core Data,Yes,No
+Remote Credentials,Credentials used for FTP,Remote Credential,Integration,ReadiNow Core Data,No,Yes
+Repair Report,,Repair,,,Yes,Yes
+Reply,,Reply Record,,ReadiNow Core Data,Yes,Yes
+Report Picker Report,,Report,,ReadiNow Core Data,Yes,Yes
+Report Template Output Converters,,Report Template Output Converter,,ReadiNow Core Data,Yes,Yes
+Report Templates,,Report Template,Document Library,ReadiNow Core Data,No,No
+Reports,List of all the console reports,Report,Resources,ReadiNow Core Data,No,No
+Reports (Admin),,Resource Picker Type,,ReadiNow Core Data,No,No
+Resource,,Resource,,ReadiNow Console,Yes,Yes
+Resource Key Relationship,,Resource Key Relationship,,ReadiNow Core Data,Yes,Yes
+Resource Keys,,Resource Key,Resources,ReadiNow Core Data,No,No
+Retention Policies,,Retention Policy,Settings,ReadiNow Core Data,Yes,Yes
+SAML Identity Provider Users,,Identity Provider User,,ReadiNow Core Data,Yes,Yes
+SAML Identity Providers,SAML Identity Provider Picker Report,Identity Provider,,ReadiNow Core Data,No,No
+Schedule Daily Repeat,,Schedule Daily Repeat,,ReadiNow Console,Yes,Yes
+Schedule One Off,,Schedule One Off,,ReadiNow Console,Yes,Yes
+Scheduled Export,All the scheduled file exports.,Scheduled Export Configuration,Integration,ReadiNow Core Data,Yes,Yes
+Scheduled Import,Import jobs that are running on a schedule,Scheduled Import Configuration,Integration,ReadiNow Core Data,Yes,Yes
+Schedules,,Schedule,,ReadiNow Core Data,No,No
+Screens,,Screen,Resources,ReadiNow Core Data,No,No
+Sections,,Section,,ReadiNow Core Data,No,Yes
+Sections Picker,,Section,,ReadiNow Core Data,Yes,No
+Security Audit Log,,Audit Log Entry,Security,ReadiNow Core Data,Yes,Yes
+Send Records,,Send Record,,ReadiNow Core Data,Yes,Yes
+Sent Email,,Sent Email,,ReadiNow Core Data,Yes,Yes
+Service Form Report,,Service Form,,,Yes,Yes
+Service Report,,Service,,,Yes,Yes
+SMS Send Records,,SMS send record,,ReadiNow Core Data,Yes,Yes
+SSH Key Credentials,SSH private key credentials used for FTP,SSH Key Credential,,ReadiNow Core Data,Yes,Yes
+String Field,,String Field,,ReadiNow Core Data,Yes,Yes
+Survey Answers for Survey Results Form,,Survey Answer,,ReadiNow Core Data,Yes,Yes
+Survey Questions,,Survey Question,,ReadiNow Core Data,No,Yes
+Survey Questions Picker,Picker report for Survey Questions,Survey Question,,ReadiNow Core Data,Yes,No
+Survey Responses,,Survey Result,,ReadiNow Core Data,Yes,Yes
+Survey Results,,Survey Result,Surveys,ReadiNow Core Data,No,No
+Surveys,,User Survey,Surveys,ReadiNow Core Data,No,No
+Task Default Report,,Task,,ReadiNow Core Data,Yes,Yes
+Task Info Panel Report,,Task,,ReadiNow Core Data,No,No
+Task User Message Report,,Task,,ReadiNow Core Data,No,No
+Tasks,,Task,,ReadiNow Core Data,No,No
+Template,,Resource,,ReadiNow Console,Yes,No
+Text Field Patterns,"Manage patterns that can be used to validate text fields. Patterns are specified using 'regular expressions'.",Text Field Pattern,Settings,ReadiNow Core Data,No,No
+Themes,A list of all console theme settings types in the system.,Console Theme,Settings,ReadiNow Core Data,Yes,Yes
+Thumbnail Sizes,Thumbnail Sizes,Thumbnail Size,Settings,ReadiNow Core Data,No,No
+"Trigger on Create/Update",The list of workflow triggers that are tripped when a user creates or updates a resource.,"Trigger on Create/Update",,ReadiNow Console,Yes,Yes
+Trigger on Schedule,,Trigger On Schedule,,ReadiNow Console,Yes,Yes
+Type Search,,Type,,ReadiNow Core Data,No,No
+UI Apps,,UI App,,ReadiNow Core Data,No,No
+User Accounts,A report used to populate the contents of the UserAccounts view. ,User Account,Security,ReadiNow Core Data,No,No
+User Accounts,,User Account Count Metric Data,,ReadiNow Core Data,No,No
+User Messages,,User Message,,ReadiNow Core Data,No,Yes
+User Password Credential Picker Report,,User Password Credential,,ReadiNow Core Data,No,No
+User Password Credentials,Password Credentials used for FTP.,User Password Credential,,ReadiNow Core Data,No,Yes
+User Role Accounts,,User Account,,ReadiNow Core Data,No,No
+User Roles,A report used to populate the contents of the UserRoles view. ,User Role,Security,ReadiNow Core Data,Yes,Yes
+Vehicle Record,,Vehicle,,ReadiNow Console,No,No
+Vehicle Report,,Vehicle,,Fleet Me Adv Baseline (Nova),Yes,Yes
+Vehicle Type Analysis,,Vehicle,,ReadiNow Console,No,No
+Vehicles not serviced,,Vehicle,,ReadiNow Console,No,No
+Vendors,,Vendor,Gift Register,Gift Registry,Yes,Yes
+Workflow Picker Report,,Workflow,,ReadiNow Core Data,No,No
+Workflow Report,,Workflow,,ReadiNow Core Data,No,No
+Workflow Runs,The list of runs of workflows that have occurred.,Workflow Run,Workflows,ReadiNow Core Data,Yes,Yes
+Workflow Triggers (Admin),,"Trigger on Create/Update",,ReadiNow Core Data,No,No
+Workflows,,Workflow,Workflows,ReadiNow Console,Yes,Yes
+"Workflows - Run As Owner",,Workflow,,ReadiNow Core Data,No,No

@@ -1,0 +1,851 @@
+<!-- ReadiNow Data Package -->
+<xml version="2.0" encoding="utf-16" xmlns:k="console" xmlns="core">
+  <metadata>
+    <type>DataExport</type>
+    <platformVersion>2.209.5008.0</platformVersion>
+    <publishDate>2026-01-19 05:13:29Z</publishDate>
+  </metadata>
+  <entities>
+    <group typeId="report">
+      <!-- Reports -->
+      <report id="ef02d53f-5b24-41f5-9842-d58affc07a75">
+        <name>Reports</name>
+        <description>List of all the console reports</description>
+        <alias>console:reportsReport</alias>
+        <canCreate>True</canCreate>
+        <hideAddButton>False</hideAddButton>
+        <hideReportHeader>False</hideReportHeader>
+        <hideNewButton>False</hideNewButton>
+        <rollupSubTotals>False</rollupSubTotals>
+        <canCreateDerivedTypes>True</canCreateDerivedTypes>
+        <rollupGrandTotals>False</rollupGrandTotals>
+        <hideOnDesktop>False</hideOnDesktop>
+        <rollupRowCounts>False</rollupRowCounts>
+        <hideRemoveButton>False</hideRemoveButton>
+        <hideOnMobile>False</hideOnMobile>
+        <rollupRowLabels>False</rollupRowLabels>
+        <hideActionBar>False</hideActionBar>
+        <isCalculatedFieldReport>False</isCalculatedFieldReport>
+        <hideOnTablet>False</hideOnTablet>
+        <changeTracking>75310</changeTracking>
+        <reportUsesDefinition>report</reportUsesDefinition>
+        <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+        <k:resourceInFolder>k:resourcesSection</k:resourceInFolder>
+        <allowedDisplayBy name="Content Administrators" typeName="Full Role">5ebafea4-1d7c-4a3f-8ac3-ec41fe7a6990</allowedDisplayBy>
+        <hasConditions>
+          <!-- Description -->
+          <reportCondition id="0486b03f-08db-47d4-8f5a-5f8884ab0b62">
+            <name>Description</name>
+            <conditionIsHidden>False</conditionIsHidden>
+            <conditionDisplayOrder>1</conditionDisplayOrder>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <conditionExpression>
+              <fieldExpression id="34f3b0d3-b3f5-4016-81bb-7220a244e176">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <fieldExpressionField>description</fieldExpressionField>
+                <sourceNode>8ac5fffa-0484-416d-818a-7b5f8f2775b2</sourceNode>
+                <reportExpressionResultType>
+                  <stringArgument id="7643a9fd-2495-4452-b89e-2f3b6373f5b9">
+                    <stringMultiLine>True</stringMultiLine>
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                  </stringArgument>
+                </reportExpressionResultType>
+              </fieldExpression>
+            </conditionExpression>
+          </reportCondition>
+          <!-- Default Picker Report -->
+          <reportCondition id="3e5b2530-845b-4e40-9217-444f081bf364">
+            <name>Default Picker Report</name>
+            <conditionIsHidden>False</conditionIsHidden>
+            <conditionIsLocked>False</conditionIsLocked>
+            <conditionDisplayOrder>7</conditionDisplayOrder>
+            <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+            <columnForCondition>b8fb7688-849f-44c4-acf6-86217f425112</columnForCondition>
+            <securityOwner>administratorUserAccount</securityOwner>
+            <conditionParameter>
+              <parameter id="ac835953-f9ef-4c9a-8966-33af7c8796b3">
+                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <paramTypeAndDefault>
+                  <!-- Bool -->
+                  <boolArgument id="af0e9df4-08dc-47b7-8496-042b1703c52f">
+                    <name>Bool</name>
+                    <boolParameterValue>False</boolParameterValue>
+                    <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                  </boolArgument>
+                </paramTypeAndDefault>
+              </parameter>
+            </conditionParameter>
+            <conditionExpression>
+              <columnReferenceExpression id="d118ae7a-0a11-4094-b0b8-829ee1c8a11e">
+                <expressionReferencesColumn>b8fb7688-849f-44c4-acf6-86217f425112</expressionReferencesColumn>
+                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+              </columnReferenceExpression>
+            </conditionExpression>
+          </reportCondition>
+          <!-- Access rule -->
+          <reportCondition id="625dce82-6dcc-4fe6-82dc-224bca8dc9c8">
+            <name>Access rule</name>
+            <conditionIsHidden>False</conditionIsHidden>
+            <conditionIsLocked>False</conditionIsLocked>
+            <conditionDisplayOrder>6</conditionDisplayOrder>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <securityOwner>administratorUserAccount</securityOwner>
+            <operator>operIsNull</operator>
+            <conditionParameter>
+              <parameter id="e1982b4e-280f-4fca-97a6-3cb26d351fd8">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+              </parameter>
+            </conditionParameter>
+            <conditionExpression>
+              <resourceExpression id="c31b629a-4342-4877-a9ec-804a11aa2531">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <sourceNode>ee14eaf9-7e7a-4f0b-b939-7cd98a6755c4</sourceNode>
+                <reportExpressionResultType>
+                  <!-- InlineRelationship -->
+                  <resourceListArgument id="fd3c66ba-0d1d-4576-a99e-62f242fc0504">
+                    <name>InlineRelationship</name>
+                    <conformsToType>accessRule</conformsToType>
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                  </resourceListArgument>
+                </reportExpressionResultType>
+              </resourceExpression>
+            </conditionExpression>
+          </reportCondition>
+          <!-- Name -->
+          <reportCondition id="841112d4-ed1d-479e-83d0-a83e18d53497">
+            <name>Name</name>
+            <conditionIsHidden>False</conditionIsHidden>
+            <conditionDisplayOrder>0</conditionDisplayOrder>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <columnForCondition>9d6af41c-f2c7-4533-acbb-a47fc000393a</columnForCondition>
+            <conditionExpression>
+              <fieldExpression id="f7dd0d11-c3f6-47de-8bd4-977e9cd80e90">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <fieldExpressionField>name</fieldExpressionField>
+                <sourceNode>8ac5fffa-0484-416d-818a-7b5f8f2775b2</sourceNode>
+                <reportExpressionResultType>
+                  <stringArgument id="ff11d15d-8d63-4041-af1b-f2490ccca158">
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                  </stringArgument>
+                </reportExpressionResultType>
+              </fieldExpression>
+            </conditionExpression>
+          </reportCondition>
+          <!-- Default Display Report -->
+          <reportCondition id="a441147f-5f5a-462d-8506-a43f2442d354">
+            <name>Default Display Report</name>
+            <conditionIsHidden>False</conditionIsHidden>
+            <conditionIsLocked>False</conditionIsLocked>
+            <conditionDisplayOrder>8</conditionDisplayOrder>
+            <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+            <columnForCondition>1df6c98c-2126-4227-a4da-4b0d25e7614b</columnForCondition>
+            <securityOwner>administratorUserAccount</securityOwner>
+            <conditionParameter>
+              <parameter id="c92aad70-908e-4016-b933-3422ec2bfa53">
+                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <paramTypeAndDefault>
+                  <!-- Bool -->
+                  <boolArgument id="cc62cedd-9032-4605-a160-920490d051b3">
+                    <name>Bool</name>
+                    <boolParameterValue>False</boolParameterValue>
+                    <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                  </boolArgument>
+                </paramTypeAndDefault>
+              </parameter>
+            </conditionParameter>
+            <conditionExpression>
+              <columnReferenceExpression id="cf416777-57e2-4583-86b7-a66d25b7502f">
+                <expressionReferencesColumn>1df6c98c-2126-4227-a4da-4b0d25e7614b</expressionReferencesColumn>
+                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+              </columnReferenceExpression>
+            </conditionExpression>
+          </reportCondition>
+          <!-- Folders -->
+          <reportCondition id="aff21a49-9750-4bd8-b997-3021abc96f00">
+            <name>Folders</name>
+            <conditionIsHidden>False</conditionIsHidden>
+            <conditionIsLocked>False</conditionIsLocked>
+            <conditionDisplayOrder>5</conditionDisplayOrder>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <securityOwner>administratorUserAccount</securityOwner>
+            <conditionExpression>
+              <resourceExpression id="e18b83fc-50c3-43f3-850a-530f8c48dc81">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <sourceNode>f823f41e-84a8-492f-a2f0-6453a2807dcc</sourceNode>
+                <reportExpressionResultType>
+                  <!-- InlineRelationship -->
+                  <resourceListArgument id="7926ddc6-6ac8-4a50-8344-071ea3f70a86">
+                    <name>InlineRelationship</name>
+                    <conformsToType>k:navContainer</conformsToType>
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                  </resourceListArgument>
+                </reportExpressionResultType>
+              </resourceExpression>
+            </conditionExpression>
+          </reportCondition>
+          <!-- Applications -->
+          <reportCondition id="b42fe28c-4eee-43d1-ad1a-ddef86f1c384">
+            <name>Applications</name>
+            <conditionIsHidden>False</conditionIsHidden>
+            <conditionIsLocked>False</conditionIsLocked>
+            <conditionDisplayOrder>4</conditionDisplayOrder>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <securityOwner>administratorUserAccount</securityOwner>
+            <conditionExpression>
+              <resourceExpression id="1f4e6ff3-6a03-4dae-8cda-cfd5f3c1aa48">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <sourceNode>ad69cb0c-7ec1-4247-908d-c62e23eb4e88</sourceNode>
+                <reportExpressionResultType>
+                  <!-- InlineRelationship -->
+                  <resourceListArgument id="0fa6d485-dc04-4de8-8231-4211269ea8ba">
+                    <name>InlineRelationship</name>
+                    <conformsToType>solution</conformsToType>
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                  </resourceListArgument>
+                </reportExpressionResultType>
+              </resourceExpression>
+            </conditionExpression>
+          </reportCondition>
+          <!-- Object -->
+          <reportCondition id="e462bbd2-1331-421f-8361-8005be517da1">
+            <name>Object</name>
+            <conditionIsHidden>False</conditionIsHidden>
+            <conditionIsLocked>False</conditionIsLocked>
+            <conditionDisplayOrder>2</conditionDisplayOrder>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <securityOwner>administratorUserAccount</securityOwner>
+            <operator>operIsNotNull</operator>
+            <conditionParameter>
+              <parameter id="69b6bc4f-066c-4dc8-8e57-9f1582ac4eca">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+              </parameter>
+            </conditionParameter>
+            <conditionExpression>
+              <resourceExpression id="58735b52-f873-48b0-aa1e-baae398902df">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <sourceNode>cda8206a-f8b1-43e3-8a1a-90ade50ed14e</sourceNode>
+                <reportExpressionResultType>
+                  <!-- InlineRelationship -->
+                  <resourceListArgument id="f8204451-ec84-4eb5-9af2-5e5aad5d0c49">
+                    <name>InlineRelationship</name>
+                    <conformsToType>type</conformsToType>
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                  </resourceListArgument>
+                </reportExpressionResultType>
+              </resourceExpression>
+            </conditionExpression>
+          </reportCondition>
+        </hasConditions>
+        <reportOrderBys>
+          <reportOrderBy id="58f13e4f-28da-40b9-a917-34911c8d0a5d">
+            <reverseOrder>False</reverseOrder>
+            <orderPriority>0</orderPriority>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <orderByExpression>
+              <columnReferenceExpression id="44f825e0-b374-41b8-8ea8-cd4c761a8318">
+                <expressionReferencesColumn>9d6af41c-f2c7-4533-acbb-a47fc000393a</expressionReferencesColumn>
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <reportExpressionResultType>
+                  <stringArgument id="9b1301a5-5f52-4cf2-80bc-4739f68ae762">
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                  </stringArgument>
+                </reportExpressionResultType>
+              </columnReferenceExpression>
+            </orderByExpression>
+          </reportOrderBy>
+        </reportOrderBys>
+        <rootNode>
+          <resourceReportNode id="8ac5fffa-0484-416d-818a-7b5f8f2775b2">
+            <exactType>True</exactType>
+            <targetMustExist>True</targetMustExist>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <resourceReportNodeType>report</resourceReportNodeType>
+            <relatedReportNodes>
+              <aggregateReportNode id="54773391-2252-4aaa-b987-e31a26656a9e">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <groupedBy>
+                  <aggregateExpression id="53c2bc15-9cd7-4646-9daf-b29c199d28de">
+                    <aggregateMethod>aggList</aggregateMethod>
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                    <sourceNode>54773391-2252-4aaa-b987-e31a26656a9e</sourceNode>
+                    <aggregatedExpression>
+                      <resourceExpression id="6b3f6f1a-85df-49a8-a52f-d4e602bf3325">
+                        <reportExpressionResultType>caf4f5c8-8460-4452-a872-453b4a33bd08</reportExpressionResultType>
+                        <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                        <securityOwner>administratorUserAccount</securityOwner>
+                        <sourceNode>ad69cb0c-7ec1-4247-908d-c62e23eb4e88</sourceNode>
+                      </resourceExpression>
+                    </aggregatedExpression>
+                    <reportExpressionResultType>
+                      <!-- String -->
+                      <stringArgument id="caf4f5c8-8460-4452-a872-453b4a33bd08">
+                        <name>String</name>
+                        <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                        <securityOwner>administratorUserAccount</securityOwner>
+                      </stringArgument>
+                    </reportExpressionResultType>
+                  </aggregateExpression>
+                </groupedBy>
+                <groupedNode>
+                  <relationshipReportNode id="ad69cb0c-7ec1-4247-908d-c62e23eb4e88">
+                    <followInReverse>False</followInReverse>
+                    <exactType>False</exactType>
+                    <targetMustExist>False</targetMustExist>
+                    <targetNeedNotExist>False</targetNeedNotExist>
+                    <followRelationship>inSolution</followRelationship>
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                    <resourceReportNodeType>solution</resourceReportNodeType>
+                  </relationshipReportNode>
+                </groupedNode>
+              </aggregateReportNode>
+              <relationshipReportNode id="cda8206a-f8b1-43e3-8a1a-90ade50ed14e">
+                <followInReverse>False</followInReverse>
+                <followRecursive>False</followRecursive>
+                <checkExistenceOnly>False</checkExistenceOnly>
+                <exactType>False</exactType>
+                <targetMustExist>False</targetMustExist>
+                <constrainParent>False</constrainParent>
+                <targetNeedNotExist>False</targetNeedNotExist>
+                <includeSelfInRecursive>False</includeSelfInRecursive>
+                <followRelationship>reportUsesDefinition</followRelationship>
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <resourceReportNodeType>type</resourceReportNodeType>
+                <securityOwner>administratorUserAccount</securityOwner>
+              </relationshipReportNode>
+              <relationshipReportNode id="ee14eaf9-7e7a-4f0b-b939-7cd98a6755c4">
+                <followInReverse>True</followInReverse>
+                <followRecursive>False</followRecursive>
+                <checkExistenceOnly>False</checkExistenceOnly>
+                <exactType>False</exactType>
+                <targetMustExist>False</targetMustExist>
+                <constrainParent>False</constrainParent>
+                <targetNeedNotExist>False</targetNeedNotExist>
+                <includeSelfInRecursive>False</includeSelfInRecursive>
+                <followRelationship>accessRuleReport</followRelationship>
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <resourceReportNodeType>accessRule</resourceReportNodeType>
+                <securityOwner>administratorUserAccount</securityOwner>
+              </relationshipReportNode>
+              <relationshipReportNode id="ee1f57cc-6303-48c3-ba2b-9ff8230df0a0">
+                <followInReverse>True</followInReverse>
+                <followRecursive>False</followRecursive>
+                <checkExistenceOnly>False</checkExistenceOnly>
+                <exactType>False</exactType>
+                <targetMustExist>False</targetMustExist>
+                <constrainParent>False</constrainParent>
+                <targetNeedNotExist>False</targetNeedNotExist>
+                <includeSelfInRecursive>False</includeSelfInRecursive>
+                <followRelationship>defaultDisplayReport</followRelationship>
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <resourceReportNodeType>type</resourceReportNodeType>
+                <securityOwner>administratorUserAccount</securityOwner>
+              </relationshipReportNode>
+              <relationshipReportNode id="f32bbfe7-fdfa-4704-be76-536a4e27e3e6">
+                <followInReverse>True</followInReverse>
+                <followRecursive>False</followRecursive>
+                <checkExistenceOnly>False</checkExistenceOnly>
+                <exactType>False</exactType>
+                <targetMustExist>False</targetMustExist>
+                <constrainParent>False</constrainParent>
+                <targetNeedNotExist>False</targetNeedNotExist>
+                <includeSelfInRecursive>False</includeSelfInRecursive>
+                <followRelationship>defaultPickerReport</followRelationship>
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <resourceReportNodeType>type</resourceReportNodeType>
+                <securityOwner>administratorUserAccount</securityOwner>
+              </relationshipReportNode>
+              <aggregateReportNode id="f7f75503-2660-45aa-a2e5-f2bee47973e1">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <groupedBy>
+                  <aggregateExpression id="e03df6c7-4fa3-400f-b757-6c3757cb83da">
+                    <aggregateMethod>aggList</aggregateMethod>
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                    <sourceNode>f7f75503-2660-45aa-a2e5-f2bee47973e1</sourceNode>
+                    <aggregatedExpression>
+                      <resourceExpression id="e5527163-ac7d-4fc8-936e-4ef9a9f78de8">
+                        <reportExpressionResultType>8dc07a78-307d-4966-9ce3-ed8f52ca78a8</reportExpressionResultType>
+                        <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                        <securityOwner>administratorUserAccount</securityOwner>
+                        <sourceNode>f823f41e-84a8-492f-a2f0-6453a2807dcc</sourceNode>
+                      </resourceExpression>
+                    </aggregatedExpression>
+                    <reportExpressionResultType>
+                      <!-- String -->
+                      <stringArgument id="8dc07a78-307d-4966-9ce3-ed8f52ca78a8">
+                        <name>String</name>
+                        <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                        <securityOwner>administratorUserAccount</securityOwner>
+                      </stringArgument>
+                    </reportExpressionResultType>
+                  </aggregateExpression>
+                </groupedBy>
+                <groupedNode>
+                  <relationshipReportNode id="f823f41e-84a8-492f-a2f0-6453a2807dcc">
+                    <followInReverse>False</followInReverse>
+                    <followRecursive>False</followRecursive>
+                    <checkExistenceOnly>False</checkExistenceOnly>
+                    <exactType>False</exactType>
+                    <targetMustExist>False</targetMustExist>
+                    <constrainParent>False</constrainParent>
+                    <targetNeedNotExist>False</targetNeedNotExist>
+                    <includeSelfInRecursive>False</includeSelfInRecursive>
+                    <followRelationship>k:resourceInFolder</followRelationship>
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                    <resourceReportNodeType>k:navContainer</resourceReportNodeType>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                  </relationshipReportNode>
+                </groupedNode>
+              </aggregateReportNode>
+            </relatedReportNodes>
+          </resourceReportNode>
+        </rootNode>
+        <reportColumns>
+          <!-- Default Display Report -->
+          <reportColumn id="1df6c98c-2126-4227-a4da-4b0d25e7614b">
+            <name>Default Display Report</name>
+            <columnIsHidden>False</columnIsHidden>
+            <columnDisplayOrder>9</columnDisplayOrder>
+            <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+            <securityOwner>administratorUserAccount</securityOwner>
+            <columnFormattingRule>
+              <iconFormattingRule id="dbb02d14-b957-4673-9e11-e0a91321dca3">
+                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <iconRules>
+                  <iconRule id="dd8654bd-31ee-4a8c-a882-904e789fc24d">
+                    <rulePriority>0</rulePriority>
+                    <iconRuleCFIcon>greenTickCondFormat</iconRuleCFIcon>
+                    <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                    <iconRuleImage>greenTickCondFormatIcon</iconRuleImage>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                    <ruleCondition>
+                      <reportCondition id="0aad28d7-47f1-40b1-99d1-22963761bb52">
+                        <conditionIsHidden>False</conditionIsHidden>
+                        <conditionIsLocked>False</conditionIsLocked>
+                        <conditionDisplayOrder>0</conditionDisplayOrder>
+                        <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                        <securityOwner>administratorUserAccount</securityOwner>
+                        <operator>operIsTrue</operator>
+                        <conditionParameter>
+                          <parameter id="632cc2d8-6824-417f-843d-c9d2eed3ab30">
+                            <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                            <securityOwner>administratorUserAccount</securityOwner>
+                            <paramTypeAndDefault>
+                              <!-- Bool -->
+                              <boolArgument id="265fac3b-37c7-4904-8b53-e0a81d6cec3d">
+                                <name>Bool</name>
+                                <boolParameterValue>False</boolParameterValue>
+                                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                                <securityOwner>administratorUserAccount</securityOwner>
+                              </boolArgument>
+                            </paramTypeAndDefault>
+                          </parameter>
+                        </conditionParameter>
+                      </reportCondition>
+                    </ruleCondition>
+                  </iconRule>
+                  <iconRule id="fa3725e1-723a-415e-ad01-d0df06ca5530">
+                    <rulePriority>1</rulePriority>
+                    <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                    <ruleCondition>
+                      <reportCondition id="330789af-84ea-44dd-ae60-98491b09d5b1">
+                        <conditionIsHidden>False</conditionIsHidden>
+                        <conditionIsLocked>False</conditionIsLocked>
+                        <conditionDisplayOrder>0</conditionDisplayOrder>
+                        <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                        <securityOwner>administratorUserAccount</securityOwner>
+                      </reportCondition>
+                    </ruleCondition>
+                  </iconRule>
+                </iconRules>
+              </iconFormattingRule>
+            </columnFormattingRule>
+            <columnExpression>
+              <scriptExpression id="e89d42d6-946d-4430-8c54-fb84d7a0cd85">
+                <reportScript>any([Default Display Report])</reportScript>
+                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <sourceNode>8ac5fffa-0484-416d-818a-7b5f8f2775b2</sourceNode>
+                <reportExpressionResultType>
+                  <!-- Bool -->
+                  <boolArgument id="b435a78f-fa7c-44cd-931a-e19548d548aa">
+                    <name>Bool</name>
+                    <boolParameterValue>False</boolParameterValue>
+                    <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                  </boolArgument>
+                </reportExpressionResultType>
+              </scriptExpression>
+            </columnExpression>
+            <columnDisplayFormat>
+              <displayFormat id="5553571d-8e4e-471b-a1d2-eabb789dcce4">
+                <displayHyperlinks>False</displayHyperlinks>
+                <columnShowText>False</columnShowText>
+                <disableDefaultFormat>False</disableDefaultFormat>
+                <maxLineCount>0</maxLineCount>
+                <columnWidth>0</columnWidth>
+                <formatDecimalPlaces>0</formatDecimalPlaces>
+                <formatAlignment>alignAutomatic</formatAlignment>
+                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+              </displayFormat>
+            </columnDisplayFormat>
+          </reportColumn>
+          <!-- Description -->
+          <reportColumn id="66dcd731-5052-44e2-8789-1340f834038b">
+            <name>Description</name>
+            <columnIsHidden>False</columnIsHidden>
+            <columnDisplayOrder>2</columnDisplayOrder>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <columnExpression>
+              <fieldExpression id="3f742a80-8cd3-4efa-841d-e3c0555ec914">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <fieldExpressionField>description</fieldExpressionField>
+                <sourceNode>8ac5fffa-0484-416d-818a-7b5f8f2775b2</sourceNode>
+                <reportExpressionResultType>
+                  <stringArgument id="8e224c53-4f63-48a9-ba86-49311b6f1f35">
+                    <stringMultiLine>True</stringMultiLine>
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                  </stringArgument>
+                </reportExpressionResultType>
+              </fieldExpression>
+            </columnExpression>
+          </reportColumn>
+          <!-- Report -->
+          <reportColumn id="9d6af41c-f2c7-4533-acbb-a47fc000393a">
+            <name>Report</name>
+            <columnIsHidden>False</columnIsHidden>
+            <columnDisplayOrder>1</columnDisplayOrder>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <columnExpression>
+              <fieldExpression id="a36ec446-b29c-44f0-b5ed-9ba8593343a7">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <fieldExpressionField>name</fieldExpressionField>
+                <sourceNode>8ac5fffa-0484-416d-818a-7b5f8f2775b2</sourceNode>
+                <reportExpressionResultType>
+                  <stringArgument id="a904563f-b7a8-4bb3-ae4d-405f8b5d9b02">
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                  </stringArgument>
+                </reportExpressionResultType>
+              </fieldExpression>
+            </columnExpression>
+          </reportColumn>
+          <reportColumn id="b457f7f8-0810-456f-9ea8-d5adf03836cf">
+            <columnIsHidden>True</columnIsHidden>
+            <columnDisplayOrder>0</columnDisplayOrder>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <columnExpression>
+              <idExpression id="2f450b34-0b08-4867-954d-b0f9b53cd40d">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <sourceNode>8ac5fffa-0484-416d-818a-7b5f8f2775b2</sourceNode>
+                <reportExpressionResultType>
+                  <resourceArgument id="b87cb4eb-68c4-40b7-aa52-f3e15b8cfff5">
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                  </resourceArgument>
+                </reportExpressionResultType>
+              </idExpression>
+            </columnExpression>
+          </reportColumn>
+          <!-- Default Picker Report -->
+          <reportColumn id="b8fb7688-849f-44c4-acf6-86217f425112">
+            <name>Default Picker Report</name>
+            <columnIsHidden>False</columnIsHidden>
+            <columnDisplayOrder>8</columnDisplayOrder>
+            <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+            <securityOwner>administratorUserAccount</securityOwner>
+            <columnFormattingRule>
+              <iconFormattingRule id="a945eedd-56a1-4702-af2c-49f851664ccb">
+                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <iconRules>
+                  <iconRule id="0a933775-0b8c-42e2-b3f6-cff43d3b5159">
+                    <rulePriority>0</rulePriority>
+                    <iconRuleCFIcon>greenTickCondFormat</iconRuleCFIcon>
+                    <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                    <iconRuleImage>greenTickCondFormatIcon</iconRuleImage>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                    <ruleCondition>
+                      <reportCondition id="fbe537f7-ca5e-48b7-8746-049a7e02a6ec">
+                        <conditionIsHidden>False</conditionIsHidden>
+                        <conditionIsLocked>False</conditionIsLocked>
+                        <conditionDisplayOrder>0</conditionDisplayOrder>
+                        <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                        <securityOwner>administratorUserAccount</securityOwner>
+                        <operator>operIsTrue</operator>
+                        <conditionParameter>
+                          <parameter id="90606926-36b7-43ae-af1c-13540a5daa1e">
+                            <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                            <securityOwner>administratorUserAccount</securityOwner>
+                            <paramTypeAndDefault>
+                              <!-- Bool -->
+                              <boolArgument id="73d95cf0-c220-4879-b794-1f6e02ca5eb1">
+                                <name>Bool</name>
+                                <boolParameterValue>False</boolParameterValue>
+                                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                                <securityOwner>administratorUserAccount</securityOwner>
+                              </boolArgument>
+                            </paramTypeAndDefault>
+                          </parameter>
+                        </conditionParameter>
+                      </reportCondition>
+                    </ruleCondition>
+                  </iconRule>
+                  <iconRule id="4d156cca-4f95-4f3d-b4d4-f3d4c29fcc88">
+                    <rulePriority>1</rulePriority>
+                    <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                    <ruleCondition>
+                      <reportCondition id="2b819985-496c-4dc5-8d1c-bc76570d2ac4">
+                        <conditionIsHidden>False</conditionIsHidden>
+                        <conditionIsLocked>False</conditionIsLocked>
+                        <conditionDisplayOrder>0</conditionDisplayOrder>
+                        <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                        <securityOwner>administratorUserAccount</securityOwner>
+                      </reportCondition>
+                    </ruleCondition>
+                  </iconRule>
+                </iconRules>
+              </iconFormattingRule>
+            </columnFormattingRule>
+            <columnExpression>
+              <scriptExpression id="8f79c75f-c2c4-4699-8e1f-7682a14f4929">
+                <reportScript>any([Default Picker Report])</reportScript>
+                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <sourceNode>8ac5fffa-0484-416d-818a-7b5f8f2775b2</sourceNode>
+                <reportExpressionResultType>
+                  <!-- Bool -->
+                  <boolArgument id="fa7077dd-5f8b-4dfb-a9ef-3aaa8885fbc6">
+                    <name>Bool</name>
+                    <boolParameterValue>False</boolParameterValue>
+                    <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                  </boolArgument>
+                </reportExpressionResultType>
+              </scriptExpression>
+            </columnExpression>
+            <columnDisplayFormat>
+              <displayFormat id="28f703c9-5ca1-4a28-b876-138288379a3e">
+                <displayHyperlinks>False</displayHyperlinks>
+                <columnShowText>False</columnShowText>
+                <disableDefaultFormat>False</disableDefaultFormat>
+                <maxLineCount>0</maxLineCount>
+                <columnWidth>0</columnWidth>
+                <formatDecimalPlaces>0</formatDecimalPlaces>
+                <formatAlignment>alignAutomatic</formatAlignment>
+                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+              </displayFormat>
+            </columnDisplayFormat>
+          </reportColumn>
+          <!-- Applications -->
+          <reportColumn id="dd8a39a6-9115-4877-a2a4-06698647b46a">
+            <name>Applications</name>
+            <columnIsHidden>False</columnIsHidden>
+            <columnDisplayOrder>5</columnDisplayOrder>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <securityOwner>administratorUserAccount</securityOwner>
+            <columnExpression>53c2bc15-9cd7-4646-9daf-b29c199d28de</columnExpression>
+          </reportColumn>
+          <!-- Object -->
+          <reportColumn id="e1b107a5-509a-4be5-9259-1e0c8ce94360">
+            <name>Object</name>
+            <columnIsHidden>False</columnIsHidden>
+            <columnDisplayOrder>3</columnDisplayOrder>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <securityOwner>administratorUserAccount</securityOwner>
+            <columnExpression>
+              <resourceExpression id="e42cdbbc-0f5e-4829-bb67-6995b3b02ffb">
+                <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                <securityOwner>administratorUserAccount</securityOwner>
+                <sourceNode>cda8206a-f8b1-43e3-8a1a-90ade50ed14e</sourceNode>
+                <reportExpressionResultType>
+                  <!-- String -->
+                  <stringArgument id="a53ee60d-2e6c-46af-94ad-a51e5c711100">
+                    <name>String</name>
+                    <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+                    <securityOwner>administratorUserAccount</securityOwner>
+                  </stringArgument>
+                </reportExpressionResultType>
+              </resourceExpression>
+            </columnExpression>
+          </reportColumn>
+          <!-- Folders -->
+          <reportColumn id="e62a5315-b261-449d-a71e-29e6e172b073">
+            <name>Folders</name>
+            <columnIsHidden>False</columnIsHidden>
+            <columnDisplayOrder>4</columnDisplayOrder>
+            <inSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</inSolution>
+            <securityOwner>administratorUserAccount</securityOwner>
+            <columnExpression>e03df6c7-4fa3-400f-b757-6c3757cb83da</columnExpression>
+          </reportColumn>
+        </reportColumns>
+        <k:selectionBehavior>
+          <!-- Reports_sb -->
+          <k:consoleBehavior id="28070aaf-5de8-4fe8-9383-913b0aec5c6a">
+            <name>Reports_sb</name>
+            <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+            <k:behaviorActionMenu>
+              <!-- Reports_sb_menu -->
+              <k:actionMenu id="8605b5ba-8893-44a1-a8c6-bbfbaf611cd1">
+                <name>Reports_sb_menu</name>
+                <k:showEditInlineActionsButton>False</k:showEditInlineActionsButton>
+                <indirectInSolution name="ReadiNow Core Data" typeName="Application">abf12077-6fa5-43da-b608-b8b7514d07bb</indirectInSolution>
+              </k:actionMenu>
+            </k:behaviorActionMenu>
+          </k:consoleBehavior>
+        </k:selectionBehavior>
+      </report>
+    </group>
+  </entities>
+  <relationships />
+  <secureData />
+  <binaries />
+  <documents />
+  <aliasMap>
+    <accessRule id="d88946de-3039-4614-92f9-d2f14735373f" name="Access Rule" typeName="Managed Type" />
+    <accessRuleReport id="3e73029e-1108-4730-9ea3-d39e0f7347a3" name="Access rule to report" typeName="Relationship" />
+    <k:actionMenu id="87c82a32-03da-4141-98c8-9b1c7961d867" type="type" name="Action Menu" typeName="Type" />
+    <administratorUserAccount id="d223c5fb-1e3f-4fba-b45c-2df451eb85c7" name="Administrator" typeName="User Account" />
+    <aggList id="17d9a0ba-c29a-4427-ad9a-33056d80f1c6" name="List" typeName="Aggregate Method" />
+    <aggregatedExpression id="045a910c-f68d-444e-8ab7-f47ff2ba2a34" type="rel" />
+    <aggregateExpression id="503f7b86-3f2b-4809-8e05-4df17fcab872" type="type" name="Aggregate Expression" typeName="Type" />
+    <aggregateMethod id="2cad0012-0e2c-46d1-8786-55266e4a481c" type="rel" />
+    <aggregateReportNode id="a9bf8ffa-a3a3-41d2-b17b-61b80ef56309" type="type" name="Aggregate Node" typeName="Type" />
+    <alias id="33f30df6-4597-4f9f-950e-621c30f8f2f8" type="alias" />
+    <alignAutomatic id="471ad07b-8503-4159-92bd-1f62edf73deb" name="Automatic" typeName="Alignment" />
+    <allowedDisplayBy id="4a82bfda-d470-4bc4-ba9c-53f47bb2a566" type="revRel" />
+    <k:behaviorActionMenu id="3842ba2a-ad8f-480a-b604-df865760e4ab" type="rel" />
+    <boolArgument id="3ce0aafa-4bae-4d52-be0a-ba960e723fef" type="type" name="Yes/No" typeName="Argument Type" />
+    <boolParameterValue id="9aa6fe89-4f2f-40c9-8916-fcf465957aa1" type="bool" />
+    <canCreate id="012444bb-9956-4ca1-bfe9-c889115417b7" type="bool" />
+    <canCreateDerivedTypes id="8a779e88-91e6-4674-b627-945b5497f2a1" type="bool" />
+    <changeTracking id="923e6a9f-9a9c-42f1-93d0-12033e451a1b" type="int" />
+    <checkExistenceOnly id="4b55e417-242f-4fc2-aae9-acfdb08ac2fc" type="bool" />
+    <columnDisplayFormat id="d9ab5e87-664c-4ba8-85fa-d0b9d71b8d1f" type="rel" />
+    <columnDisplayOrder id="0df54aee-1c85-41ec-b4d5-1bd8616a1904" type="int" />
+    <columnExpression id="b4d64bef-e364-4786-ba7e-4a6b2c62d163" type="rel" />
+    <columnForCondition id="800354c4-8620-481b-87cb-ab0e6fc2f299" type="rel" />
+    <columnFormattingRule id="0a1bdfac-c557-4738-876e-6fe7acf06422" type="rel" />
+    <columnIsHidden id="ab3248b3-bb72-494f-ab86-7e1c21588380" type="bool" />
+    <columnReferenceExpression id="81b529fc-c78a-4c20-a03d-8dd6141e2815" type="type" name="Column Reference Expression" typeName="Type" />
+    <columnShowText id="4924151d-4c23-4693-86a0-cc5c2d0a8270" type="bool" />
+    <columnWidth id="7035a8a4-ad23-4173-8a9e-b344673912af" type="int" />
+    <conditionDisplayOrder id="4c56ec57-0b1e-4e81-b9b8-1685713a7a4f" type="int" />
+    <conditionExpression id="f87f2786-88fa-4978-b818-1c68a60f3abc" type="rel" />
+    <conditionIsHidden id="9c90c6fd-60cf-4397-98c1-eec6431676b9" type="bool" />
+    <conditionIsLocked id="ea98eb98-8f32-40f0-8c6e-0c370c253d64" type="bool" />
+    <conditionParameter id="65f57850-a3db-4b07-a8a4-3fb0335f48e0" type="rel" />
+    <conformsToType id="3610d25a-43a8-4fc5-ac85-891d6a162a2b" type="rel" />
+    <k:consoleBehavior id="f88456a9-6f4d-420c-973f-53d2c441b938" type="type" name="Console Behavior" typeName="Type" />
+    <constrainParent id="af90d8a5-f7e9-46cc-b68d-6e9d80fdbea4" type="bool" />
+    <defaultDisplayReport id="fde587a0-03bd-4da2-8477-cf2ea6691bc6" name="Default display report" typeName="Relationship" />
+    <defaultPickerReport id="050bd519-7e56-4cf5-afaa-f1a653253515" name="Default picker report" typeName="Relationship" />
+    <description id="a6907c5a-19db-48ca-b9be-85d81cd9081f" type="text" name="Description" typeName="String Field" />
+    <disableDefaultFormat id="8426bc67-56f3-42a6-907c-a5098c1e7a09" type="bool" />
+    <displayFormat id="caef760e-07f7-47e6-b59b-97b35ad4b6cf" type="type" name="Display Format" typeName="Type" />
+    <displayHyperlinks id="43759e3d-866e-48b7-a2d8-db9c543e4e26" type="bool" />
+    <exactType id="4f9ea6b2-4d00-471e-9202-9702d6029823" type="bool" />
+    <expressionReferencesColumn id="224e8232-8a34-480e-89f8-b98241c44f2c" type="rel" />
+    <fieldExpression id="872d794d-d0fd-4638-8c33-c3b23cf8bf3b" type="type" name="Field Expression" typeName="Type" />
+    <fieldExpressionField id="9c94542d-c9ab-46f4-a408-8f2510c1ce2f" type="rel" />
+    <followInReverse id="3d9df8c6-df98-4e5f-8905-72c6be5d5624" type="bool" />
+    <followRecursive id="450987c7-7658-46a2-b9bc-fb313e15fe63" type="bool" />
+    <followRelationship id="10ea1d3c-d5d5-47d6-ac0c-fea5a2e1b6a1" type="rel" />
+    <formatAlignment id="4ee2ecbe-6c91-4af4-b56d-d154f6d07ff9" type="rel" />
+    <formatDecimalPlaces id="faf089ed-8f53-4fcf-865d-9c9acf88acd7" type="int" />
+    <greenTickCondFormat id="07e1bf9e-24ef-4ceb-bded-e9f4c3d88075" name="Green Tick Conditional Format" typeName="Conditional Format Icon" />
+    <greenTickCondFormatIcon id="13bb76c4-7273-47fe-be8e-1b252450fbe5" name="Green Tick Format Icon" typeName="Icon" />
+    <groupedBy id="a64dea2b-ce94-490e-83b2-8f29aa607987" type="rel" />
+    <groupedNode id="b7259240-c4f4-4341-a760-dd5a5f7ba5c7" type="rel" />
+    <hasConditions id="23b51be8-5d7b-43d8-a3f2-30dbfa72b6d7" type="rel" />
+    <hideActionBar id="e897864c-92d6-4ab2-9a70-91188b57ed84" type="bool" />
+    <hideAddButton id="45edc917-46f7-4616-aa96-ea111d1f9472" type="bool" />
+    <hideNewButton id="680d2b42-3059-465f-a830-ef0e33f5d70d" type="bool" />
+    <hideOnDesktop id="b884b515-5157-465a-819f-ab5aca7b24d2" type="bool" />
+    <hideOnMobile id="de601ccc-cf41-4d6d-8c60-0d48d6bf31e1" type="bool" />
+    <hideOnTablet id="fa429df1-47a7-464e-9a48-0f904acb3afc" type="bool" />
+    <hideRemoveButton id="dc12bda6-7c5d-40ff-9e43-d1b98c5e8d24" type="bool" />
+    <hideReportHeader id="601476f3-dfab-46bf-a54d-39f09287f71b" type="bool" />
+    <iconFormattingRule id="c439a5d1-89e1-43c1-90d7-02999ddf0092" type="type" name="Icon Conditional Formatting Rule" typeName="Type" />
+    <iconRule id="168882ae-0f58-45aa-b4e3-141dc514811e" type="type" name="Icon Rule Condition" typeName="Type" />
+    <iconRuleCFIcon id="09b05f06-8a62-4097-9e84-341e36eb4ff1" type="rel" />
+    <iconRuleImage id="9335a29c-1dcc-459c-9128-d8564e2c4089" type="rel" />
+    <iconRules id="7e5ac91e-6882-4135-9d57-61862a284b42" type="rel" />
+    <idExpression id="6a13a795-190b-4883-b14d-0572582f51ca" type="type" name="Report Resource Id Expression" typeName="Type" />
+    <includeSelfInRecursive id="c101c89f-4fc2-4a09-bbcd-e00149129732" type="bool" />
+    <indirectInSolution id="54e16d01-c53f-407f-add8-4c906b6ca5dc" type="rel" />
+    <inSolution id="7c77c3a0-75b5-4c59-99f6-3ba9229e6a55" type="rel" name="Resource in application" typeName="Relationship" />
+    <isCalculatedFieldReport id="f7dc840f-e1d1-4f1f-9a7e-529fc1ef97a2" type="bool" />
+    <maxLineCount id="4cd783c0-e3c4-4123-af9d-9c9872ad683b" type="int" />
+    <name id="f8def406-90a1-4580-94f4-1b08beac87af" type="text" name="Name" typeName="String Field" />
+    <k:navContainer id="f27351dc-f0d5-4ec7-9801-0c3d77a05280" name="Navigation Container" typeName="Managed Type" />
+    <operator id="bd10a512-0f8a-4a0d-9792-4e353f0474a0" type="rel" />
+    <operIsNotNull id="c7387f74-920e-4ada-a100-542a819968a9" name="Is Not Null" typeName="Condition Operator" />
+    <operIsNull id="550a064c-002d-4075-ac0c-8ca68601fff0" name="Is Null" typeName="Condition Operator" />
+    <operIsTrue id="38154809-e28e-4f42-9fae-a2aabf36fc82" name="Is True" typeName="Condition Operator" />
+    <orderByExpression id="1f825d32-6463-4bd6-a87e-f72238ec9614" type="rel" />
+    <orderPriority id="43c99d8a-f3ec-4cfb-b135-8651daaa2958" type="int" />
+    <parameter id="4637876a-f7a7-4c4e-87a0-c8141bb29814" type="type" name="Parameter" typeName="Type" />
+    <paramTypeAndDefault id="b6f12a59-74a5-4545-ab3e-10b8cf585b0b" type="rel" />
+    <relatedReportNodes id="33b16071-2dd7-4119-8fdb-1aeb4ea82f54" type="rel" />
+    <relationshipReportNode id="7ca86bd2-6263-4308-8042-13cb04077fd2" type="type" name="Relationship Node" typeName="Type" />
+    <report id="4902f0f8-c77e-406f-a75d-1a44e585ad5f" type="type" name="Report" typeName="Managed Type" />
+    <reportColumn id="cbfe49f2-357c-457f-96df-a57c5688c041" type="type" name="Column" typeName="Type" />
+    <reportColumns id="92e050ea-a7e2-462d-b67e-1683b1c851ef" type="rel" />
+    <reportCondition id="4be3628b-690a-4015-9837-0b37ac6f9362" type="type" name="Condition" typeName="Type" />
+    <reportExpressionResultType id="2174bb57-91d1-466b-b459-ad425aa57022" type="rel" />
+    <reportOrderBy id="8e21cc57-80c9-49cb-9e35-ca2ac89e002c" type="type" name="Report Order" typeName="Type" />
+    <reportOrderBys id="34006277-717e-49b1-8e61-63927c12405e" type="rel" />
+    <reportScript id="8952b89d-60d6-4b0a-b601-f169f722fe1b" type="text" />
+    <reportUsesDefinition id="468d052f-b1e8-4e70-aa9e-e249b08e895b" type="rel" name="Report to definition" typeName="Relationship" />
+    <resourceArgument id="05bbc88c-69f0-4a75-90b6-6321e40c9113" type="type" name="Record Argument" typeName="Argument Type" />
+    <resourceExpression id="a808950b-5f38-402d-8114-521d6133ae00" type="type" name="Resource Expression" typeName="Type" />
+    <k:resourceInFolder id="989e4a92-e177-480b-8df4-9a997ac0c62d" type="rel" name="Resource in folder" typeName="Relationship" />
+    <resourceListArgument id="459f9453-59b6-4fe1-9d6c-0266cd818607" type="type" name="Record List" typeName="Argument Type" />
+    <resourceReportNode id="fb62db70-3482-4cb2-81ae-2192d9a39bd6" type="type" name="Resource Node" typeName="Type" />
+    <resourceReportNodeType id="7d86e7fa-f307-4811-a438-3eb494efe58c" type="rel" />
+    <k:resourcesSection id="45651f92-a34a-4290-b62c-fb40a56ebe56" name="Resources" typeName="Navigation Section" />
+    <reverseOrder id="d85de2e3-dff7-4847-8bb0-6baeae717fc0" type="bool" />
+    <rollupGrandTotals id="ab30002f-f0b4-4357-b638-b7f7cb11b8e1" type="bool" />
+    <rollupRowCounts id="c17fba17-6312-491f-89c7-3afc1424a086" type="bool" />
+    <rollupRowLabels id="e5e65a12-e426-4344-b21c-77fa6d64d188" type="bool" />
+    <rollupSubTotals id="7ab52f68-9383-4673-a786-91955fb8498d" type="bool" />
+    <rootNode id="92a404ce-ad00-40d5-9dee-5588621d5351" type="rel" />
+    <ruleCondition id="f56f552d-e9ce-4477-9794-d1038481db6d" type="rel" />
+    <rulePriority id="12976642-a900-43be-bc2d-e996a5d926da" type="int" />
+    <scriptExpression id="5257e0f1-8b7d-4c4e-b16b-ab42591589fc" type="type" name="Script Expression" typeName="Type" />
+    <securityOwner id="a715539d-0425-4488-a950-54dca3d88925" type="rel" />
+    <k:selectionBehavior id="d8597841-fd3e-4140-acae-1aeb2aaf6beb" type="rel" />
+    <k:showEditInlineActionsButton id="5c56b320-8ffb-4b60-9b04-b2a4b93bb314" type="bool" />
+    <solution id="f6ebea8a-0989-4ae0-be53-5d6541cb0908" name="Application" typeName="Type" />
+    <sourceNode id="b385b664-22b7-4ed0-a194-a42e45e5b7f0" type="rel" />
+    <stringArgument id="4f9c5fa8-02f5-47eb-9e25-0090d2049c8d" type="type" name="String" typeName="Argument Type" />
+    <stringMultiLine id="f3a0aa14-a918-45a8-8fd0-296b9286f30f" type="bool" />
+    <targetMustExist id="697fe56c-bbf9-4e91-8b44-0a17ed8c7bec" type="bool" />
+    <targetNeedNotExist id="b4bca1b2-83f6-45b4-94ce-f3b7044cfdcc" type="bool" />
+    <type id="c0c6de86-2c65-47d2-bd5d-1751eed77378" name="Type" typeName="Type" />
+  </aliasMap>
+  <doNotRemove />
+</xml>
